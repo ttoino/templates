@@ -24,22 +24,22 @@
         "test": "vitest"{% endif %}
     },
     "dependencies": {
-        "hono": "4.13.16"
+        "hono": "5.0.7"
     },
     "devDependencies": {
 {% if tests %}        "@cloudflare/vitest-pool-workers": "0.23.0",
 {% endif %}        "@eslint/compat": "2.1.1",
         "@eslint/js": "^10.0.1",
-        "@types/node": "22.20.5",
+        "@types/node": "26.6.12",
         "eslint": "10.14.0",
         "eslint-config-prettier": "^10.1.8",
         "eslint-plugin-perfectionist": "5.13.0",
         "globals": "17.14.0",
         "prettier": "3.9.10",
-        "typescript": "^6.0.3",
+        "typescript": "7.1.2",
         "typescript-eslint": "8.72.1",
-{% if tests %}        "vitest": "4.1.12",
+{% if tests %}        "vitest": "5.1.2",
 {% endif %}        "wrangler": "4.156.0"
     },
-    "packageManager": "pnpm@11.28.10"
+    "packageManager": "pnpm@12.31.0"
 }
